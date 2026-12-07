@@ -1,1 +1,1 @@
-This is version from branch B.
+This is the resolved version after merging branch A and branch B.
