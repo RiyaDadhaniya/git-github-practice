@@ -1,2 +1,3 @@
 This is the original content for Git Reset practice.
 This line is added to practice soft reset.
+This line is added to practice mixed reset.
