@@ -1,1 +1,2 @@
 This is the original content for Git Reset practice.
+This line is added to practice soft reset.
