@@ -1,0 +1,14 @@
+#!/bin/sh
+
+while read local_ref local_sha remote_ref remote_sha
+do
+    case "$remote_ref" in
+        refs/heads/staging|refs/heads/production)
+            echo "ERROR: Direct push is not allowed."
+            echo "Please create a Pull Request."
+            exit 1
+            ;;
+    esac
+done
+
+exit 0
